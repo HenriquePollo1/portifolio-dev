@@ -1,0 +1,74 @@
+.services{
+    background-color: var(--gray-600);
+}
+
+.Header-services span:first-of-type {
+    padding-top: 88px;   
+}
+
+.Header-services span:nth-of-type(2) {
+    padding-top: 8px;
+    padding-bottom: 56px;
+}
+
+.Header-services{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.grid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:24px;
+    padding-bottom: 120px;
+}
+
+.contact{
+    background-image: url(../assets/background/Background_Contacts.png);
+    background-size: cover;
+}
+
+.header-contact span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-contact span:first-of-type {
+     padding-top: 128px;
+     margin-bottom:8px;
+}
+
+.header-contact span:nth-child(2) {
+    margin-bottom:8px;
+}
+
+.header-contact span:nth-child(3) {
+    line-height:1px;
+}
+
+.links span{
+    gap:12px;
+    display: flex;
+    align-items: center;
+}
+
+.links span{
+    width: 400px;
+    height: 68px;
+    background-color:var(--gray-400);
+    border-radius:8px;
+    margin-bottom:16px;
+}
+
+.links{
+    margin-top: 48px;
+    display: grid;
+    justify-content: center;
+    
+}
+
+

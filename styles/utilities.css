@@ -1,0 +1,34 @@
+.red-color{
+    color: var(--red);
+}
+
+.purple-color{
+    color: var(--purple)
+}
+
+.gray-100{
+    color: var(--gray-100);
+}
+
+.gray-200{
+    color: var(--gray-200);
+}
+
+.gray-400{
+    color:var(--gray-400)
+}
+
+.text-md{
+    font: var(--text-md);
+}
+
+.subtitle{
+    font: var(--subtitle);
+}
+
+.title-Md{
+    font: var(--title-mg-Asap);
+}
+.maven-pro-medium{
+    font:var(--text-md)
+}

@@ -1,0 +1,30 @@
+.container .item img{
+    width: 330px;
+    height: 280px;
+}
+
+
+.projects{
+    background-color: var(--gray-400);
+    padding-bottom: 144px;
+}
+
+.Header-projects{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.Header-projects span:nth-child(1){
+    margin-bottom: 8px;
+}
+
+.container{
+    margin-top: 56px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-around;
+    justify-items: center;
+    grid-column-gap: 24px;
+    grid-row-gap: 24px;
+}
